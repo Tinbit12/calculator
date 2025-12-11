@@ -1,0 +1,99 @@
+:root {
+    --bg-light: #f0f0f3;
+    --bg-purple: #f3e8f8;
+    --main-text: #333;
+    --shadow-light: #ffffff;
+    --shadow-dark: #d1d9e6;
+    --equal-color: #f7b4c6;
+    --equal-text: #904c64;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: var(--bg-purple);
+}
+
+
+.calculator {
+    width: 300px;
+    padding: 25px;
+    border-radius: 30px;
+    background: var(--bg-light);
+    box-shadow: 10px 10px 20px var(--shadow-dark),
+                -10px -10px 20px var(--shadow-light);
+}
+
+.display {
+    margin-bottom: 30px;
+    padding: 20px 15px;
+    border-radius: 20px;
+    box-shadow: inset 5px 5px 10px var(--shadow-dark),
+                inset -5px -5px 10px var(--shadow-light);
+}
+
+#result {
+    width: 100%;
+    border: none;
+    background: transparent;
+    text-align: right;
+    font-size: 2.5em;
+    color: var(--main-text);
+    padding: 0;
+    outline: none;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 15px;
+}
+
+.btn {
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: var(--main-text);
+    background: var(--bg-light);
+    cursor: pointer;
+    box-shadow: 5px 5px 10px var(--shadow-dark),
+                -5px -5px 10px var(--shadow-light);
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    box-shadow: 2px 2px 5px var(--shadow-dark),
+                -2px -2px 5px var(--shadow-light);
+}
+
+.btn:active {
+    box-shadow: inset 3px 3px 7px var(--shadow-dark),
+                inset -3px -3px 7px var(--shadow-light);
+}
+
+
+
+.equal-large {
+    grid-column: 3 / 5;
+    grid-row: 5 / 6;
+    border-radius: 30px;
+    background-color: var(--equal-color);
+    color: var(--equal-text);
+    box-shadow: 5px 5px 10px var(--shadow-dark),
+                -5px -5px 10px var(--shadow-light);
+}
+
+.equal-large:active {
+    box-shadow: inset 3px 3px 7px #c790a1,
+                inset -3px -3px 7px #ffdae9;
+}
+
+.equal-large::before {
+    content: "";
+}
